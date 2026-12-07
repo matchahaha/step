@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f2eb">
+  <meta name="description" content="Find your next favorite pair at Tabang Kicks. Shop sneakers and everyday shoes online.">
+  <title>Tabang Kicks — Find your stride</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">FREE delivery on orders over ₱3,000 <span aria-hidden="true">✦</span> Proudly from Tabang, Bulacan</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Tabang Kicks home">
+      <span class="brand-mark" aria-hidden="true">TK</span>
+      <span>TABANG<span class="brand-light">KICKS</span></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#story">Our story</a>
+      <a href="#store">Visit us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button admin-trigger" id="adminOpen" aria-label="Admin login" title="Admin login">♙</button>
+      <button class="cart-button" id="cartOpen" aria-label="Open shopping bag">Bag <span id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> MADE FOR EVERYDAY MOVEMENT</p>
+        <h1>Find your<br><span>own stride.</span></h1>
+        <p class="hero-description">Good shoes take you places. Find a pair that feels like you, from your first step to your next big thing.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#shop">Shop the collection <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#store">Find our store <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero-note"><span class="note-stars" aria-hidden="true">★★★★★</span><span>Good pairs. Fair prices. Local love.</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image-frame">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Bright red running sneaker on a clean backdrop">
+          <div class="image-stamp"><span>THE EVERYDAY</span><strong>EDIT 01</strong></div>
+        </div>
+        <div class="floating-note"><span class="floating-dot"></span> Your next favorite pair<br><strong>starts here.</strong></div>
+        <span class="hero-scribble" aria-hidden="true">step out<br>your way</span>
+      </div>
+      <div class="hero-bottom"><span>01 — 10 styles to explore</span><span>Scroll to find your fit <b aria-hidden="true">↓</b></span></div>
+    </section>
+
+    <section class="shop-section section-shell" id="shop">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span> THE GOOD STUFF</p>
+          <h2>Pick your <span>pair.</span></h2>
+        </div>
+        <p class="section-intro">Everyday comfort, standout details. Find your kind of shoe in our latest collection.</p>
+      </div>
+      <div class="shop-toolbar">
+        <div class="filter-group" role="group" aria-label="Filter shoes by category">
+          <button class="filter-chip is-active" data-category="All">All pairs <span>10</span></button>
+          <button class="filter-chip" data-category="Sneakers">Sneakers</button>
+          <button class="filter-chip" data-category="Running">Running</button>
+          <button class="filter-chip" data-category="Casual">Casual</button>
+        </div>
+        <label class="sort-control">Sort by
+          <select id="sortProducts" aria-label="Sort products">
+            <option value="featured">Featured</option>
+            <option value="price-low">Price: low to high</option>
+            <option value="price-high">Price: high to low</option>
+            <option value="name">Name: A to Z</option>
+          </select>
+        </label>
+      </div>
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      <p class="shop-footnote">All prices are in Philippine pesos. Pay on delivery or by e-wallet at checkout.</p>
+    </section>
+
+    <section class="story-section" id="story">
+      <div class="story-image">
+        <img src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="Classic canvas sneakers ready for an everyday adventure" loading="lazy">
+        <span class="story-image-tag">WALK YOUR OWN WAY</span>
+      </div>
+      <div class="story-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> A LITTLE ABOUT US</p>
+        <h2>Local roots.<br><span>Big-step energy.</span></h2>
+        <p>Tabang Kicks started with a simple idea: finding a pair you love shouldn't be complicated. We're a small local shoe shop bringing together comfortable, good-looking pairs for school days, work days, and all the in-between.</p>
+        <p>We're based right here in Tabang, Bulacan. Thanks for shopping local and taking us along for the ride.</p>
+        <a class="text-link" href="#store">Come say hello <span aria-hidden="true">→</span></a>
+        <div class="story-stats"><div><strong>10</strong><span>curated styles</span></div><div><strong>₱</strong><span>prices that feel right</span></div><div><strong>1</strong><span>local community</span></div></div>
+      </div>
+    </section>
+
+    <section class="visit-section section-shell" id="store">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span> COME ON BY</p>
+          <h2>Find us in <span>Tabang.</span></h2>
+        </div>
+        <a class="button button-outline" href="https://www.google.com/maps/search/?api=1&amp;query=Tabang%2C+Guiguinto%2C+Bulacan" target="_blank" rel="noopener noreferrer">Open Google Maps <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="map-card">
+        <iframe title="Map showing Tabang, Guiguinto, Bulacan" src="https://maps.google.com/maps?q=Tabang%2C%20Guiguinto%2C%20Bulacan&amp;z=14&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <div class="map-caption"><span class="map-pin" aria-hidden="true">⌖</span><div><strong>Tabang Kicks</strong><span>Tabang, Guiguinto, Bulacan, Philippines</span></div><span class="map-caption-arrow" aria-hidden="true">↗</span></div>
+      </div>
+      <p class="location-note">Tap “Open Google Maps” for directions. Exact storefront address can be updated by the shop admin.</p>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="contact-inner section-shell">
+        <div>
+          <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> NEED A HAND?</p>
+          <h2>Let's talk<br><span>shoe stuff.</span></h2>
+          <p>Questions about sizing, orders, or what's in stock? We're happy to help.</p>
+        </div>
+        <div class="contact-details">
+          <a href="mailto:hello@tabangkicks.ph"><span>EMAIL US</span><strong>hello@tabangkicks.ph</strong><b aria-hidden="true">↗</b></a>
+          <a href="tel:+639171234567"><span>GIVE US A RING</span><strong>+63 917 123 4567</strong><b aria-hidden="true">↗</b></a>
+          <div><span>STORE HOURS</span><strong>Mon – Sat, 9 AM – 6 PM</strong><small>Tabang, Guiguinto, Bulacan</small></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand brand-footer" href="#home"><span class="brand-mark" aria-hidden="true">TK</span><span>TABANG<span class="brand-light">KICKS</span></span></a>
+    <span>Made for wherever you're headed. © <span id="year"></span> Tabang Kicks</span>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+
+  <div class="overlay" id="cartOverlay" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-labelledby="cartTitle" aria-hidden="true">
+    <div class="drawer-header"><div><p class="eyebrow">YOUR PICKS</p><h2 id="cartTitle">The bag <span id="bagCountLabel">(0)</span></h2></div><button class="close-button" data-close-cart aria-label="Close shopping bag">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-empty" id="cartEmpty"><span aria-hidden="true">✳</span><h3>Your bag's taking a break.</h3><p>Find a pair that makes you want to get moving.</p><button class="button button-dark" id="continueShopping">Explore the shoes</button></div>
+    <div class="cart-summary" id="cartSummary" hidden>
+      <div><span>Subtotal</span><strong id="cartSubtotal">₱0</strong></div>
+      <div class="delivery-note">Delivery fee is confirmed with your order.</div>
+      <button class="button button-dark checkout-button" id="checkoutOpen">Continue to checkout <span aria-hidden="true">→</span></button>
+    </div>
+  </aside>
+
+  <dialog class="modal" id="checkoutDialog" aria-labelledby="checkoutTitle">
+    <form class="modal-card checkout-form" id="checkoutForm">
+      <button type="button" class="close-button modal-close" data-close-dialog aria-label="Close checkout">×</button>
+      <p class="eyebrow">ONE LAST THING</p>
+      <h2 id="checkoutTitle">Your details, please.</h2>
+      <p class="modal-intro">We'll use these details to confirm and deliver your order.</p>
+      <div class="form-grid">
+        <label class="field-full">Full name<input name="name" autocomplete="name" required minlength="2" placeholder="Your name"></label>
+        <label>Email address<input name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label>
+        <label>Contact number<input name="phone" type="tel" autocomplete="tel" required pattern="[0-9+() -]{7,20}" placeholder="+63 9XX XXX XXXX"></label>
+        <label class="field-full">Delivery address<textarea name="address" autocomplete="street-address" rows="2" required minlength="8" placeholder="House / street, barangay, city"></textarea></label>
+        <label class="field-full">Payment method<select name="payment" required><option value="Cash on delivery">Cash on delivery</option><option value="GCash">GCash</option><option value="Maya">Maya</option></select></label>
+      </div>
+      <div class="checkout-total"><span>Order total</span><strong id="checkoutTotal">₱0</strong></div>
+      <p class="form-error" id="checkoutError" role="alert"></p>
+      <button class="button button-dark checkout-submit" type="submit">Confirm my order <span aria-hidden="true">→</span></button>
+      <p class="privacy-note">Your details stay in this browser demo and are not sent to a server.</p>
+    </form>
+  </dialog>
+
+  <dialog class="modal" id="confirmationDialog" aria-labelledby="confirmationTitle">
+    <div class="modal-card confirmation-card">
+      <button type="button" class="close-button modal-close" data-close-dialog aria-label="Close order confirmation">×</button>
+      <div class="success-icon" aria-hidden="true">✓</div>
+      <p class="eyebrow">ORDER RECEIVED</p>
+      <h2 id="confirmationTitle">You're all set!</h2>
+      <p id="confirmationMessage">Thanks for shopping with Tabang Kicks.</p>
+      <button class="button button-dark" data-close-dialog>Keep exploring</button>
+    </div>
+  </dialog>
+
+  <dialog class="modal" id="adminLoginDialog" aria-labelledby="adminLoginTitle">
+    <form class="modal-card admin-login-form" id="adminLoginForm">
+      <button type="button" class="close-button modal-close" data-close-dialog aria-label="Close admin login">×</button>
+      <p class="eyebrow">STORE MANAGEMENT</p>
+      <h2 id="adminLoginTitle">Admin sign in.</h2>
+      <p class="modal-intro">Sign in to manage orders and view recorded sales.</p>
+      <label>Email address<input name="email" type="email" autocomplete="username" required placeholder="Owner email"></label>
+      <label>Password<input name="password" type="password" autocomplete="current-password" required placeholder="Password"></label>
+      <p class="form-error" id="adminLoginError" role="alert"></p>
+      <button class="button button-dark checkout-submit" type="submit">Sign in <span aria-hidden="true">→</span></button>
+      <p class="privacy-note">Demo admin access is stored in this site's JavaScript. Do not use this for real customer data.</p>
+    </form>
+  </dialog>
+
+  <dialog class="admin-dialog" id="adminDialog" aria-labelledby="adminTitle">
+    <div class="admin-layout">
+      <aside class="admin-sidebar">
+        <a class="brand admin-brand" href="#admin"><span class="brand-mark" aria-hidden="true">TK</span><span>TABANG<span class="brand-light">KICKS</span></span></a>
+        <p class="admin-label">STORE ADMIN</p>
+        <nav class="admin-nav" aria-label="Admin navigation">
+          <button class="admin-nav-link is-active" data-admin-view="overview"><span>◫</span> Overview</button>
+          <button class="admin-nav-link" data-admin-view="sales"><span>▤</span> Sales &amp; orders</button>
+          <button class="admin-nav-link" data-admin-view="products"><span>◈</span> Products</button>
+          <button class="admin-nav-link" data-admin-view="settings"><span>⚙</span> Settings</button>
+          <button class="admin-nav-link" data-admin-view="information"><span>ⓘ</span> More information</button>
+        </nav>
+        <div class="admin-sidebar-bottom"><span class="admin-status-dot"></span> Store is online<button id="adminLogout">Sign out ↗</button></div>
+      </aside>
+      <section class="admin-main">
+        <header class="admin-topbar"><div><p class="eyebrow">TABANG KICKS / ADMIN</p><h1 id="adminTitle">Overview</h1></div><button class="close-button admin-close" id="adminClose" aria-label="Close admin dashboard">×</button></header>
+        <div class="admin-content" id="adminContent"></div>
+      </section>
+    </div>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
